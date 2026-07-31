@@ -1,0 +1,85 @@
+
+
+a{
+    font-family: system-ui, sans-serif;
+    color: #011020;
+    font-weight: 500;
+    text-decoration: none;
+}
+.mon-titre1{
+        background-color:#bfc5ca;
+        border: 1px solid rgb(1, 1, 48);
+        border-radius: 20px 20px 20px 20px;
+        padding: 10px;
+
+}
+
+h1{
+  font-family: system-ui, sans-serif;
+  color:#011d3d ; 
+}
+
+p{
+   font-family: system-ui, sans-serif;
+}
+
+img{
+    border-radius: 300px 300px 300px 300px ;
+    width: 100px;
+    height: 100px;
+    border: 1px solid rgb(1, 1, 48);
+}
+
+body{
+    background-color: rgb(106, 139, 143);
+}
+
+
+.ma-deuxieme{
+        background-color:#bfc5ca;
+        border: 1px solid rgb(1, 1, 48);
+        border-radius: 20px 20px 20px 20px;
+        padding: 10px;
+        font-family: system-ui, sans-serif;
+        margin-top: 20px;
+
+
+}
+
+h2,h3{
+    color:#e30613 ;
+}
+
+.ma-troisieme{
+        background-color:#bfc5ca;
+        border: 1px solid rgb(1, 1, 48);
+        border-radius: 20px 20px 20px 20px;
+        padding: 10px;
+        font-family: system-ui, sans-serif;
+        margin-top: 20px;
+
+}
+
+.btn-envoi{
+    background-color:#002d62;
+}
+
+input[value]{
+    color: white;
+}
+
+.btn-envoi:hover{
+    background-color: #e30613;
+
+}
+
+footer{
+    font-family: system-ui, sans-serif;
+    text-align: center;
+    font-weight: 500;
+}
+
+hr{
+    box-shadow: 10px 4px 10px rgb(4, 4, 32);
+    width: 300px;
+}
