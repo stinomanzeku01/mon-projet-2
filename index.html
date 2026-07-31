@@ -3,55 +3,48 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>mon portofolio</title>
+    <title>mon blog personnel</title>
 
-    <link rel="stylesheet" href="./css/styles.css">
+    <link rel="stylesheet" href="./css/style.css">
 </head>
-<div class="contenair">
-    <body>
-    <header>
-        <nav>
-            <a href="https://www.linkedin.com/in/stino-manzeku-0898b0251/">mon profil linkedin</a>
-        </nav>
-        <section class="mon-titre1">
-             <img src="./img/mon profil.jpg" alt="ma photo de profil" height="300" width="300">
-        <h1>bonjour,je suis MANDZEKHU stino</h1>
-        <p>bienvenue sur mon portofolio.je démarre mon parcours dans le développement web fullstuck</p>
-        </section>
-               
-        
+<body>
+  <div class="bloc-conteneur">
+      <header>
+         <section class="titre-tete">
+          <h1>mon blog personnel</h1>
+
+         <p id="color-paragraphe">developpement & apprentissage</p>   
+         </section>
     </header>
+
     <main>
-        <section class="mon-titre1">
-             <h2>mes competences</h2>
-
-       <ul>
-        <li>HTML5 sémantique</li>
-        <li>Css3 flexbox</li>
-       </ul>
-       </div>
+        <section class="titre-principale">
+           <h2>à propos de moi</h2>
+                <img src="./img/mon profil.jpg" alt="ma phto de profil" width="300" height="200">
+                 
+             <p>bonjour je m'appelle <strong>MANDZEKHU stino </strong>je suis etudiant en developpement web</p>
         </section>
-           
-          <section class="mon-titre1">
-             <h3>me contacter</h3>
 
-       <form action="contact">
-            <section class="button-envoi">
-                <label for="email">votre email</label>
-            <input type="email" id="email" name="email" placeholder="votre email">
-            <input type="button" class="btn-envoi" value="envoyez">
-            </section>
-     </form>
-          </section>
-         
+        <section class="titre-principale">
+          <h2>mes compétences</h2>
+        <ul>
+            <li id="premier">html-structure de la page</li>
+            <li id="deuxieme">css-mise en forme</li>
+            <li id="troisieme">javascript-interactivité</li>
+        </ul>
+  
+        </section>
+
+      <section class="titre-principale">
+        <h2>articles récents</h2>
+        <p style="bold">Apprendre Html en 7 jours</p>
+        <p>dans cet article ,je partage mon experience d'apprentissage du html</p>
+        <h2 id="  ">lire la suite</h2>
+      </section>
+
+
     </main>
-
-    <footer>
-        <hr>
-        <p>mentions légales-kadea academy</p>
-    </footer>
+  </div>
     
 </body>
-</div>
-
 </html>
